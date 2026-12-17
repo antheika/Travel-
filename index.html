@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Карта моїх подорожей</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="hero">
+    <nav>
+        <div class="logo">Travel ✈</div>
+
+        <div class="nav-links">
+            <a href="#home">Головна</a>
+            <a href="#places">Країни</a>
+            <a href="#route">Маршрут</a>
+            <a href="#things">Список речей</a>
+        </div>
+    </nav>
+
+    <div class="hero-content" id="home">
+        <p class="subtitle">МОЯ МАЛЕНЬКА ПРИГОДА</p>
+        <h1>Карта моїх<br>подорожей</h1>
+        <p>Світ створений для того, щоб його відкривати.</p>
+        <a href="#places" class="main-button">Відкрити світ</a>
+    </div>
+</header>
+
+<main>
+
+<!-- КРАЇНИ -->
+
+<section id="places">
+
+    <p class="section-label">МОЇ МРІЇ</p>
+    <h2>Місця, які я хочу відвідати</h2>
+
+    <div class="cards">
+
+        <article class="card">
+            <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=900" alt="Італія">
+            <div class="card-info">
+                <span>🇮🇹 ІТАЛІЯ</span>
+                <h3>Рим</h3>
+                <p>Мрію побачити Колізей, старовинні вулиці та скуштувати справжню італійську піцу.</p>
+                <button onclick="showInfo('Італія')">Дізнатися більше</button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=900" alt="Франція">
+            <div class="card-info">
+                <span>🇫🇷 ФРАНЦІЯ</span>
+                <h3>Париж</h3>
+                <p>Хочу побачити Ейфелеву вежу, прогулятися красивими вулицями та відвідати музеї.</p>
+                <button onclick="showInfo('Франція')">Дізнатися більше</button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=900" alt="Японія">
+            <div class="card-info">
+                <span>🇯🇵 ЯПОНІЯ</span>
+                <h3>Токіо</h3>
+                <p>Цікавлюся японською культурою, традиціями, храмами та цвітінням сакури.</p>
+                <button onclick="showInfo('Японія')">Дізнатися більше</button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=900" alt="Велика Британія">
+            <div class="card-info">
+                <span>🇬🇧 ВЕЛИКА БРИТАНІЯ</span>
+                <h3>Лондон</h3>
+                <p>Хочу побачити Біг-Бен, Тауерський міст і відчути атмосферу старовинного міста.</p>
+                <button onclick="showInfo('Велика Британія')">Дізнатися більше</button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=900" alt="США">
+            <div class="card-info">
+                <span>🇺🇸 США</span>
+                <h3>Нью-Йорк</h3>
+                <p>Мрію побачити хмарочоси, Центральний парк і знамениту Статую Свободи.</p>
+                <button onclick="showInfo('США')">Дізнатися більше</button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://images.unsplash.com/photo-1469521669194-babb45599def?w=900" alt="Нова Зеландія">
+            <div class="card-info">
+                <span>🇳🇿 НОВА ЗЕЛАНДІЯ</span>
+                <h3>Окленд</h3>
+                <p>Мрію побачити високі гори, зелені долини, красиві озера та неймовірну природу Нової Зеландії.</p>
+                <button onclick="showInfo('Нова Зеландія')">Дізнатися більше</button>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- МАРШРУТ -->
+
+<section class="route" id="route">
+
+    <p class="section-label">ПЛАНУВАННЯ</p>
+    <h2>Мій майбутній маршрут</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Країна</th>
+                <th>Місто</th>
+                <th>Що побачити</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr><td>Італія</td><td>Рим</td><td>Колізей</td></tr>
+            <tr><td>Франція</td><td>Париж</td><td>Ейфелева вежа</td></tr>
+            <tr><td>Японія</td><td>Токіо</td><td>Сакура</td></tr>
+            <tr><td>Велика Британія</td><td>Лондон</td><td>Біг-Бен</td></tr>
+            <tr><td>США</td><td>Нью-Йорк</td><td>Статуя Свободи</td></tr>
+            <tr><td>Нова Зеландія</td><td>Окленд</td><td>Природа та гори</td></tr>
+        </tbody>
+    </table>
+
+</section>
+
+<!-- СПИСОК РЕЧЕЙ -->
+
+<section id="things">
+
+    <p class="section-label">ПІДГОТОВКА</p>
+    <h2>Що взяти з собою?</h2>
+
+    <div class="checklist">
+
+        <p>Познач речі, які вже покладені у валізу ✨</p>
+
+        <label><input type="checkbox"> Паспорт та документи</label>
+        <label><input type="checkbox"> Телефон і зарядний пристрій</label>
+        <label><input type="checkbox"> Фотоапарат</label>
+        <label><input type="checkbox"> Зручний одяг</label>
+        <label><input type="checkbox"> Взуття</label>
+        <label><input type="checkbox"> Засоби гігієни</label>
+        <label><input type="checkbox"> Особиста аптечка</label>
+        <label><input type="checkbox"> Гроші та банківська картка</label>
+        <label><input type="checkbox"> Навушники</label>
+        <label><input type="checkbox"> Сонцезахисні окуляри</label>
+
+        <div class="progress">
+            <div id="progress-bar"></div>
+        </div>
+
+        <p id="progress-text">Зібрано: 0 із 10</p>
+
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <h2>Подорожі починаються з мрії 🌿</h2>
+    <p>© 2026 | Карта моїх подорожей</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

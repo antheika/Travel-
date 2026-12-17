@@ -1,0 +1,303 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: #f8faf7;
+    color: #40594b;
+}
+
+/* Головний екран */
+
+.hero {
+    min-height: 600px;
+    background:
+        linear-gradient(rgba(40, 65, 50, 0.35), rgba(40, 65, 50, 0.35)),
+        url("https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1800")
+        center/cover;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(8px);
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #d5e9c9;
+}
+
+/* Заголовок */
+
+.hero-content {
+    text-align: center;
+    padding: 110px 20px;
+}
+
+.subtitle {
+    letter-spacing: 5px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 65px;
+    margin: 20px 0;
+}
+
+.hero-content p {
+    font-size: 17px;
+}
+
+.main-button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 35px;
+    background: #dcebdc;
+    color: #456b59;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    background: white;
+    transform: scale(1.05);
+}
+
+/* Секції */
+
+section {
+    max-width: 1150px;
+    margin: 90px auto;
+    padding: 0 25px;
+}
+
+.section-label {
+    color: #9ab69e;
+    letter-spacing: 4px;
+    text-align: center;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    text-align: center;
+    margin: 15px 0 40px;
+    color: #456b59;
+}
+
+/* Картки країн */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(50, 80, 60, 0.08);
+    transition: 0.35s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(50, 80, 60, 0.15);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-info {
+    padding: 25px;
+}
+
+.card-info span {
+    color: #94ad96;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    margin: 10px 0;
+}
+
+.card p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #718077;
+}
+
+.card button {
+    border: none;
+    background: #dcebdc;
+    color: #456b59;
+    padding: 12px 20px;
+    margin-top: 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: 0.3s;
+}
+
+.card button:hover {
+    background: #456b59;
+    color: white;
+}
+
+/* Таблиця */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px #0000000c;
+}
+
+th, td {
+    padding: 18px;
+    text-align: center;
+    border-bottom: 1px solid #edf1ed;
+}
+
+th {
+    background: #587b65;
+    color: white;
+}
+
+tr:hover {
+    background: #edf5ee;
+}
+
+/* Список речей */
+
+.checklist {
+    background: white;
+    max-width: 650px;
+    margin: auto;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px #0000000c;
+}
+
+.checklist > p:first-child {
+    margin-bottom: 20px;
+}
+
+.checklist label {
+    display: block;
+    padding: 12px;
+    border-bottom: 1px solid #edf1ed;
+    cursor: pointer;
+}
+
+.checklist input {
+    accent-color: #668d70;
+    margin-right: 12px;
+}
+
+.progress {
+    height: 12px;
+    background: #e8eee8;
+    border-radius: 20px;
+    margin-top: 25px;
+    overflow: hidden;
+}
+
+#progress-bar {
+    height: 100%;
+    width: 0%;
+    background: #7fa68a;
+    border-radius: 20px;
+    transition: 0.4s;
+}
+
+#progress-text {
+    text-align: center;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Підвал */
+
+footer {
+    background: #456b59;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+footer h2 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+/* Адаптація для телефону */
+
+@media(max-width: 700px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links a {
+        margin: 5px;
+        display: inline-block;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    section h2 {
+        font-size: 29px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 10px 5px;
+    }
+}
